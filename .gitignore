@@ -1,0 +1,4 @@
+# Ignore the entire aws-fr directory
+aws-fr/
+env
+__pycache__

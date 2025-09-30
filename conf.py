@@ -1,0 +1,6 @@
+from os import environ
+
+AWS_ACCESS_KEY_ID = environ.get("AWS_ACCESS_KEY_ID")
+AWS_SECRET_ACCESS_KEY = environ.get("AWS_SECRET_ACCESS_KEY")
+AWS_DEFAULT_REGION = environ.get("AWS_DEFAULT_REGION")
+DYNAMODB_TABLE_NAME = environ.get("DYNAMODB_TABLE_NAME")
